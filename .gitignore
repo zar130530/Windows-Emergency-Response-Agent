@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.pkl
+.session_state*
+_session_state*
+~$*
+Project.zip
